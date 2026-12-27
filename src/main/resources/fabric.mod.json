@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "bott_totem_plus",
+  "version": "${version}",
+  "name": "BOTT TOTEM+",
+  "description": "Client-side totem HUD, pop counter and visual alerts by BottMC_YT.",
+  "authors": ["BottMC_YT"],
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.bottmc.totemplus.BottTotemClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.0",
+    "minecraft": "26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  },
+  "icon": "assets/bott_totem_plus/icon.png",
+  "suggests": { "modmenu": "*" }
+}
